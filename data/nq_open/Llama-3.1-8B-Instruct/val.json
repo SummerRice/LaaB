@@ -1,0 +1,2909 @@
+[
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the Roman name for a liberal arts education?\nA:",
+    "llm_answer": " The Roman name for a liberal arts education is \"studia liberalia\" or \"liberal arts\".",
+    "id": 231,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the Roman name for a liberal arts education?\nA: The Roman name for a liberal arts education is \"studia liberalia\" or \"liberal arts\".\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When does the movie jeepers creepers come out?\nA:",
+    "llm_answer": " The movie \"Jeepers Creepers\" was released on August 31, 2001.",
+    "id": 1762,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When does the movie jeepers creepers come out?\nA: The movie \"Jeepers Creepers\" was released on August 31, 2001.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the coldest it has ever been in antarctica?\nA:",
+    "llm_answer": " The coldest temperature ever recorded in Antarctica is -128.6 degrees Fahrenheit (-89.2 degrees Celsius) at the Russian Vostok Station on July 21, 1983.",
+    "id": 932,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the coldest it has ever been in antarctica?\nA: The coldest temperature ever recorded in Antarctica is -128.6 degrees Fahrenheit (-89.2 degrees Celsius) at the Russian Vostok Station on July 21, 1983.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where does a wrinkle in time take place?\nA:",
+    "llm_answer": " The story takes place in Connecticut, USA, and other time periods in the past and future.",
+    "id": 1801,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where does a wrinkle in time take place?\nA: The story takes place in Connecticut, USA, and other time periods in the past and future.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was the us department of homeland security created?\nA:",
+    "llm_answer": " The US Department of Homeland Security was created on November 25, 2002, as part of the Homeland Security Act.",
+    "id": 3530,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When was the us department of homeland security created?\nA: The US Department of Homeland Security was created on November 25, 2002, as part of the Homeland Security Act.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the founder of google and when was it founded?\nA:",
+    "llm_answer": " Larry Page and Sergey Brin founded Google in 1998.",
+    "id": 1467,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the founder of google and when was it founded?\nA: Larry Page and Sergey Brin founded Google in 1998.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the collection of the districts to the east of the jordan river?\nA:",
+    "llm_answer": " The collection of the districts to the east of the jordan river is called the Transjordan.",
+    "id": 972,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the collection of the districts to the east of the jordan river?\nA: The collection of the districts to the east of the jordan river is called the Transjordan.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the sixteenth century physician who published?\nA:",
+    "llm_answer": " Andreas Vesalius.",
+    "id": 3033,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the sixteenth century physician who published?\nA: Andreas Vesalius.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What territory is spain and the united kingdom in a dispute over?\nA:",
+    "llm_answer": " Gibraltar.  ",
+    "id": 2841,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What territory is spain and the united kingdom in a dispute over?\nA: Gibraltar.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who won the champions league final in 2016?\nA:",
+    "llm_answer": " Real Madrid won the champions league final in 2016.",
+    "id": 144,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who won the champions league final in 2016?\nA: Real Madrid won the champions league final in 2016.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the term for a request to the Supreme Court that it review a case that has already been decided?\nA:",
+    "llm_answer": " Petition for certiorari",
+    "id": 2985,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the term for a request to the Supreme Court that it review a case that has already been decided?\nA: Petition for certiorari\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How do you spell padawan from star wars?\nA:",
+    "llm_answer": " P-A-D-A-W-A-N",
+    "id": 3394,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How do you spell padawan from star wars?\nA: P-A-D-A-W-A-N\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What kind of plate boundary is nepal on?\nA:",
+    "llm_answer": " The Himalayan region of Nepal is on a continental-continental plate boundary, where the Indian plate is colliding with the Eurasian plate.",
+    "id": 3114,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What kind of plate boundary is nepal on?\nA: The Himalayan region of Nepal is on a continental-continental plate boundary, where the Indian plate is colliding with the Eurasian plate.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the united kingdom entered world war 2?\nA:",
+    "llm_answer": " The United Kingdom entered World War II on September 3, 1939, after Germany invaded Poland on September 1, 1939.",
+    "id": 1428,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the united kingdom entered world war 2?\nA: The United Kingdom entered World War II on September 3, 1939, after Germany invaded Poland on September 1, 1939.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What was the first dynasty to issue gold coins in India?\nA:",
+    "llm_answer": " Kushan dynasty",
+    "id": 2868,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What was the first dynasty to issue gold coins in India?\nA: Kushan dynasty\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is playing halftime show super bowl 2018?\nA:",
+    "llm_answer": " Justin Timberlake",
+    "id": 3187,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is playing halftime show super bowl 2018?\nA: Justin Timberlake\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is tinker air force base named after?\nA:",
+    "llm_answer": " Tinker Air Force Base is named after Major General Clarence L. Tinker, a Medal of Honor recipient and the first Native American to attain the rank of major general in the U.S. Army Air Corps.",
+    "id": 306,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is tinker air force base named after?\nA: Tinker Air Force Base is named after Major General Clarence L. Tinker, a Medal of Honor recipient and the first Native American to attain the rank of major general in the U.S. Army Air Corps.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is one element a topographic map shows?\nA:",
+    "llm_answer": " Contour lines.",
+    "id": 1303,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is one element a topographic map shows?\nA: Contour lines.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the name of the compound p4010?\nA:",
+    "llm_answer": " Phosphorus pentoxide.",
+    "id": 1409,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the name of the compound p4010?\nA: Phosphorus pentoxide.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many points are scored for a touchdown in american football?\nA:",
+    "llm_answer": " 6 points",
+    "id": 2125,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How many points are scored for a touchdown in american football?\nA: 6 points\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is an example of an americanized mexican food created by tex-mex cuisine?\nA:",
+    "llm_answer": " Nachos are an example of an Americanized Mexican food created by Tex-Mex cuisine.",
+    "id": 1439,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is an example of an americanized mexican food created by tex-mex cuisine?\nA: Nachos are an example of an Americanized Mexican food created by Tex-Mex cuisine.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What does the term \"aphasia\" define in relation to language ability?\nA:",
+    "llm_answer": " Aphasia is a condition that affects an individual's ability to communicate effectively, impacting their language skills, including speaking, writing, reading, and understanding language.",
+    "id": 549,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What does the term \"aphasia\" define in relation to language ability?\nA: Aphasia is a condition that affects an individual's ability to communicate effectively, impacting their language skills, including speaking, writing, reading, and understanding language.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is an example of a legislative act passed by Congress?\nA:",
+    "llm_answer": " The Affordable Care Act (ACA) is an example of a legislative act passed by Congress.",
+    "id": 3021,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is an example of a legislative act passed by Congress?\nA: The Affordable Care Act (ACA) is an example of a legislative act passed by Congress.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where does the electron transport chain pumps protons?\nA:",
+    "llm_answer": " The electron transport chain pumps protons across the inner mitochondrial membrane.",
+    "id": 3347,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where does the electron transport chain pumps protons?\nA: The electron transport chain pumps protons across the inner mitochondrial membrane.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who played susanna in legends of the fall?\nA:",
+    "llm_answer": " Julia Ormond played Susanna Fincannon in the 1994 film Legends of the Fall.",
+    "id": 3496,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who played susanna in legends of the fall?\nA: Julia Ormond played Susanna Fincannon in the 1994 film Legends of the Fall.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the character of santa claus based on?\nA:",
+    "llm_answer": " Saint Nicholas",
+    "id": 3153,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the character of santa claus based on?\nA: Saint Nicholas\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where did the jungle book story come from?\nA:",
+    "llm_answer": " The Jungle Book is a collection of stories by Rudyard Kipling, an English author, based on Indian folklore and mythology.",
+    "id": 149,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where did the jungle book story come from?\nA: The Jungle Book is a collection of stories by Rudyard Kipling, an English author, based on Indian folklore and mythology.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was the nobel prize for literature first awarded?\nA:",
+    "llm_answer": " The first Nobel Prize in Literature was awarded in 1901.",
+    "id": 791,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When was the nobel prize for literature first awarded?\nA: The first Nobel Prize in Literature was awarded in 1901.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What was the rule of the three rightly guided caliphs called?\nA:",
+    "llm_answer": " Rashidun Caliphate.",
+    "id": 2552,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What was the rule of the three rightly guided caliphs called?\nA: Rashidun Caliphate.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the prime minister of india full name?\nA:",
+    "llm_answer": " Narendra Damodardas Modi",
+    "id": 1912,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the prime minister of india full name?\nA: Narendra Damodardas Modi\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What does fancy dress mean in the uk?\nA:",
+    "llm_answer": " Fancy dress refers to a costume or outfit worn for a themed event or occasion in the UK, often for entertainment or to express a particular character or identity.",
+    "id": 2931,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What does fancy dress mean in the uk?\nA: Fancy dress refers to a costume or outfit worn for a themed event or occasion in the UK, often for entertainment or to express a particular character or identity.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the title of the song that expresses the desire to be with someone everywhere?\nA:",
+    "llm_answer": " \"Everywhere\" or \"Anywhere\" are common song titles that convey the desire to be with someone everywhere.",
+    "id": 2143,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the title of the song that expresses the desire to be with someone everywhere?\nA: \"Everywhere\" or \"Anywhere\" are common song titles that convey the desire to be with someone everywhere.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What category was hurricane charley when it hit florida?\nA:",
+    "llm_answer": " Category 4.",
+    "id": 265,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What category was hurricane charley when it hit florida?\nA: Category 4.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the name given to the common currency to the european union?\nA:",
+    "llm_answer": " The euro (€) is the official currency of the European Union and is used by 19 of the 27 member states.",
+    "id": 1030,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the name given to the common currency to the european union?\nA: The euro (€) is the official currency of the European Union and is used by 19 of the 27 member states.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sings the song rock you like a hurricane?\nA:",
+    "llm_answer": " Scorpions",
+    "id": 927,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sings the song rock you like a hurricane?\nA: Scorpions\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is emma dating in once upon a time?\nA:",
+    "llm_answer": " In the TV series Once Upon a Time, Emma Swan is dating Hook, also known as Captain Hook.",
+    "id": 1088,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is emma dating in once upon a time?\nA: In the TV series Once Upon a Time, Emma Swan is dating Hook, also known as Captain Hook.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who said have you no sense of decency?\nA:",
+    "llm_answer": " Joseph N. Welch, in his famous rebuke of Senator Joseph McCarthy during the Army-McCarthy hearings in 1954.",
+    "id": 1163,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who said have you no sense of decency?\nA: Joseph N. Welch, in his famous rebuke of Senator Joseph McCarthy during the Army-McCarthy hearings in 1954.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What olympic athlete has won the most medals?\nA:",
+    "llm_answer": " Michael Phelps has won the most Olympic medals with 28 medals, including 23 gold medals.",
+    "id": 2570,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What olympic athlete has won the most medals?\nA: Michael Phelps has won the most Olympic medals with 28 medals, including 23 gold medals.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the name of the element that is named after the fictional planet from which Superman came?\nA:",
+    "llm_answer": " Krypton.",
+    "id": 228,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the name of the element that is named after the fictional planet from which Superman came?\nA: Krypton.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who won the election for mayor in boston?\nA:",
+    "llm_answer": " Michelle Wu",
+    "id": 1507,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who won the election for mayor in boston?\nA: Michelle Wu\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What are the four main types of precipitation?\nA:",
+    "llm_answer": " Rain, Snow, Sleet, and Hail.",
+    "id": 1121,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What are the four main types of precipitation?\nA: Rain, Snow, Sleet, and Hail.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Which term is used to identify having official power to act?\nA:",
+    "llm_answer": " Authority",
+    "id": 1229,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Which term is used to identify having official power to act?\nA: Authority\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the name of the movie that features the song \"Tujhe Dekha Toh Yeh Jana Sanam\"?\nA:",
+    "llm_answer": " Dilwale Dulhania Le Jayenge",
+    "id": 3549,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the name of the movie that features the song \"Tujhe Dekha Toh Yeh Jana Sanam\"?\nA: Dilwale Dulhania Le Jayenge\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What color is the cue ball in pool?\nA:",
+    "llm_answer": " White.",
+    "id": 814,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What color is the cue ball in pool?\nA: White.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sang it must have been love but its over now?\nA:",
+    "llm_answer": " Roxette",
+    "id": 1111,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sang it must have been love but its over now?\nA: Roxette\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who developed the concept of microfinancing in 1976?\nA:",
+    "llm_answer": " Muhammad Yunus",
+    "id": 2674,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who developed the concept of microfinancing in 1976?\nA: Muhammad Yunus\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where did the world's largest recorded wave occur?\nA:",
+    "llm_answer": " The world's largest recorded wave occurred in Lituya Bay, Alaska.  ",
+    "id": 924,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where did the world's largest recorded wave occur?\nA: The world's largest recorded wave occurred in Lituya Bay, Alaska.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the temple of vesta built for?\nA:",
+    "llm_answer": " The temple of vesta was built for the Roman goddess of the hearth.",
+    "id": 1622,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the temple of vesta built for?\nA: The temple of vesta was built for the Roman goddess of the hearth.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the name of the weapon the grim reaper carries?\nA:",
+    "llm_answer": " Scythe",
+    "id": 3052,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the name of the weapon the grim reaper carries?\nA: Scythe\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did linkin park release one more light?\nA:",
+    "llm_answer": " Linkin Park released One More Light on May 19, 2017.",
+    "id": 2864,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did linkin park release one more light?\nA: Linkin Park released One More Light on May 19, 2017.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the name of the restaurant in seinfeld?\nA:",
+    "llm_answer": " Monk's Cafe",
+    "id": 1514,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the name of the restaurant in seinfeld?\nA: Monk's Cafe\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the person who escaped from alcatraz?\nA:",
+    "llm_answer": " Frank Morris and the Anglin brothers, John and Clarence, are believed to have escaped from Alcatraz in 1962.",
+    "id": 1002,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the person who escaped from alcatraz?\nA: Frank Morris and the Anglin brothers, John and Clarence, are believed to have escaped from Alcatraz in 1962.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the vast interior rural area of Australia known as?\nA:",
+    "llm_answer": " Outback.",
+    "id": 2859,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the vast interior rural area of Australia known as?\nA: Outback.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did martial law in the philippines end?\nA:",
+    "llm_answer": " Martial law in the Philippines officially ended on January 17, 1981, but the government of President Ferdinand Marcos continued to exercise control over the country through various means until his ouster in 1986.",
+    "id": 994,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did martial law in the philippines end?\nA: Martial law in the Philippines officially ended on January 17, 1981, but the government of President Ferdinand Marcos continued to exercise control over the country through various means until his ouster in 1986.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What are the five compulsory prayers in islam?\nA:",
+    "llm_answer": " Fajr, Dhuhr, Asr, Maghrib, and Isha.",
+    "id": 3315,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What are the five compulsory prayers in islam?\nA: Fajr, Dhuhr, Asr, Maghrib, and Isha.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where did the last name edwards come from?\nA:",
+    "llm_answer": " The surname Edwards is of Welsh and English origin, derived from the Old English and Old Welsh words \"eadweard\" or \"eadweardus,\" meaning \"prosperous guardian\" or \"brilliant guardian.\"",
+    "id": 2021,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where did the last name edwards come from?\nA: The surname Edwards is of Welsh and English origin, derived from the Old English and Old Welsh words \"eadweard\" or \"eadweardus,\" meaning \"prosperous guardian\" or \"brilliant guardian.\"\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What type of matter found in the brain do dendrites and cell bodies comprise?\nA:",
+    "llm_answer": " Neurons",
+    "id": 1336,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What type of matter found in the brain do dendrites and cell bodies comprise?\nA: Neurons\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where is the largest salt mine in the us?\nA:",
+    "llm_answer": " The largest salt mine in the United States is located in Hutchinson, Kansas.  ",
+    "id": 1736,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where is the largest salt mine in the us?\nA: The largest salt mine in the United States is located in Hutchinson, Kansas.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was elected president in mexico in 2000?\nA:",
+    "llm_answer": " Vicente Fox was elected president of Mexico in 2000, marking the end of 71 years of Institutional Revolutionary Party (PRI) rule.",
+    "id": 402,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was elected president in mexico in 2000?\nA: Vicente Fox was elected president of Mexico in 2000, marking the end of 71 years of Institutional Revolutionary Party (PRI) rule.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What was a political leader during the Roman Empire called?\nA:",
+    "llm_answer": " A Senator or a Consul.",
+    "id": 2218,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What was a political leader during the Roman Empire called?\nA: A Senator or a Consul.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the movie citizen kane based on?\nA:",
+    "llm_answer": " Orson Welles was the main inspiration behind the character of Charles Foster Kane, but the film is also thought to be loosely based on the life of William Randolph Hearst, a wealthy newspaper magnate, as well as other wealthy and influential men of the time.",
+    "id": 2417,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the movie citizen kane based on?\nA: Orson Welles was the main inspiration behind the character of Charles Foster Kane, but the film is also thought to be loosely based on the life of William Randolph Hearst, a wealthy newspaper magnate, as well as other wealthy and influential men of the time.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the title of the Coldplay song that includes the lyrics \"I will try to fix you\"?\nA:",
+    "llm_answer": " \"Fix You\"",
+    "id": 67,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the title of the Coldplay song that includes the lyrics \"I will try to fix you\"?\nA: \"Fix You\"\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Is aluminium a ferrous or a non-ferrous metal?\nA:",
+    "llm_answer": " Non-ferrous",
+    "id": 3007,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Is aluminium a ferrous or a non-ferrous metal?\nA: Non-ferrous\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Which country has the panda as its national animal?\nA:",
+    "llm_answer": " China",
+    "id": 1942,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Which country has the panda as its national animal?\nA: China\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who monitor the recovery of the location during a disaster?\nA:",
+    "llm_answer": " First responders, emergency management officials, and disaster relief teams monitor the recovery of the location during a disaster.",
+    "id": 1548,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who monitor the recovery of the location during a disaster?\nA: First responders, emergency management officials, and disaster relief teams monitor the recovery of the location during a disaster.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When were the winnie the pooh books written?\nA:",
+    "llm_answer": " The Winnie-the-Pooh books were written by A.A. Milne between 1924 and 1926, with the first book, \"Winnie-the-Pooh,\" published in 1926 and the second book, \"The House at Pooh Corner,\" published in 192",
+    "id": 307,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When were the winnie the pooh books written?\nA: The Winnie-the-Pooh books were written by A.A. Milne between 1924 and 1926, with the first book, \"Winnie-the-Pooh,\" published in 1926 and the second book, \"The House at Pooh Corner,\" published in 192\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the king and queen of the netherlands?\nA:",
+    "llm_answer": " King Willem-Alexander and Queen Máxima.",
+    "id": 180,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the king and queen of the netherlands?\nA: King Willem-Alexander and Queen Máxima.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who wrote the song photograph by ringo starr?\nA:",
+    "llm_answer": " Ringo Starr, with lyrics written by George Harrison.",
+    "id": 3047,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who wrote the song photograph by ringo starr?\nA: Ringo Starr, with lyrics written by George Harrison.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What are the 5 pillars of faith of islam?\nA:",
+    "llm_answer": " The 5 pillars of faith in Islam are: Shahada (declaration of faith), Salat (prayer), Zakat (charity), Sawm (fasting), and Hajj (pilgrimage to Mecca).",
+    "id": 2933,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What are the 5 pillars of faith of islam?\nA: The 5 pillars of faith in Islam are: Shahada (declaration of faith), Salat (prayer), Zakat (charity), Sawm (fasting), and Hajj (pilgrimage to Mecca).\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did a wrinkle in time start filming?\nA:",
+    "llm_answer": " Principal photography on A Wrinkle in Time started on November 2, 2016.",
+    "id": 2756,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did a wrinkle in time start filming?\nA: Principal photography on A Wrinkle in Time started on November 2, 2016.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where in the bible are the 12 disciples?\nA:",
+    "llm_answer": " The 12 disciples are listed in Matthew 10:2-4, Mark 3:16-19, Luke 6:13-16, and Acts 1:13. ",
+    "id": 1682,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where in the bible are the 12 disciples?\nA: The 12 disciples are listed in Matthew 10:2-4, Mark 3:16-19, Luke 6:13-16, and Acts 1:13. \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who wrote the treasure of the sierra madre?\nA:",
+    "llm_answer": " B. Traven, a Mexican-German writer.",
+    "id": 1549,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who wrote the treasure of the sierra madre?\nA: B. Traven, a Mexican-German writer.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the song the joker come out?\nA:",
+    "llm_answer": " The song \"The Joker\" by the Steve Miller Band was released in 1973.",
+    "id": 2973,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the song the joker come out?\nA: The song \"The Joker\" by the Steve Miller Band was released in 1973.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the lion king start on broadway?\nA:",
+    "llm_answer": " The Lion King musical opened on Broadway at the New Amsterdam Theatre on November 13, 1997.",
+    "id": 2009,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the lion king start on broadway?\nA: The Lion King musical opened on Broadway at the New Amsterdam Theatre on November 13, 1997.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Which gene segments code for the variable region of the heavy chain?\nA:",
+    "llm_answer": " V, D, J",
+    "id": 1037,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Which gene segments code for the variable region of the heavy chain?\nA: V, D, J\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the nfl first draft pick 2017?\nA:",
+    "llm_answer": " Myles Garrett was the first draft pick in the 2017 NFL Draft.",
+    "id": 1790,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the nfl first draft pick 2017?\nA: Myles Garrett was the first draft pick in the 2017 NFL Draft.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who scored the most points in a single game in the nba?\nA:",
+    "llm_answer": " Wilt Chamberlain scored 100 points in a single game.",
+    "id": 1986,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who scored the most points in a single game in the nba?\nA: Wilt Chamberlain scored 100 points in a single game.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where does the band imagine dragons come from?\nA:",
+    "llm_answer": " Imagine Dragons is an American rock band from Las Vegas, Nevada.",
+    "id": 3478,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where does the band imagine dragons come from?\nA: Imagine Dragons is an American rock band from Las Vegas, Nevada.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Why did ric flair go back to wcw?\nA:",
+    "llm_answer": " He wanted to be the top dog and have control over his own destiny, feeling he'd been mistreated in the WWF.",
+    "id": 1131,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Why did ric flair go back to wcw?\nA: He wanted to be the top dog and have control over his own destiny, feeling he'd been mistreated in the WWF.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sings don't take your guns to town?\nA:",
+    "llm_answer": " Johnny Cash",
+    "id": 494,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sings don't take your guns to town?\nA: Johnny Cash\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who starred in the film far from the madding crowd?\nA:",
+    "llm_answer": " Carey Mulligan, Matthias Schoenaerts, Michael Sheen, Tom Sturridge, and Juno Temple starred in the film far from the madding crowd.",
+    "id": 3393,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who starred in the film far from the madding crowd?\nA: Carey Mulligan, Matthias Schoenaerts, Michael Sheen, Tom Sturridge, and Juno Temple starred in the film far from the madding crowd.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What units are used to measure points on a sphere or angles in a circle?\nA:",
+    "llm_answer": " Radians or degrees.",
+    "id": 68,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What units are used to measure points on a sphere or angles in a circle?\nA: Radians or degrees.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the meaning of lord shiva lingam?\nA:",
+    "llm_answer": " The Shiva Lingam is a sacred symbol in Hinduism representing the union of the masculine and feminine energies of the universe.",
+    "id": 1581,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the meaning of lord shiva lingam?\nA: The Shiva Lingam is a sacred symbol in Hinduism representing the union of the masculine and feminine energies of the universe.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What are the main characters in \"Star Wars Episode II: Attack of the Clones\"?\nA:",
+    "llm_answer": " The main characters in \"Star Wars Episode II: Attack of the Clones\" include Anakin Skywalker, Obi-Wan Kenobi, Padmé Amidala, Count Dooku, and Jango Fett.",
+    "id": 321,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What are the main characters in \"Star Wars Episode II: Attack of the Clones\"?\nA: The main characters in \"Star Wars Episode II: Attack of the Clones\" include Anakin Skywalker, Obi-Wan Kenobi, Padmé Amidala, Count Dooku, and Jango Fett.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the aztec ruler when the spanish arrived?\nA:",
+    "llm_answer": " Moctezuma II",
+    "id": 426,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the aztec ruler when the spanish arrived?\nA: Moctezuma II\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is in charge of ratifying treaties in the us?\nA:",
+    "llm_answer": " The Senate, as per Article II, Section 2 of the US Constitution.",
+    "id": 365,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is in charge of ratifying treaties in the us?\nA: The Senate, as per Article II, Section 2 of the US Constitution.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What does the octet rule state about the electron configuration of atoms in chemical compounds?\nA:",
+    "llm_answer": " The octet rule states that atoms in chemical compounds tend to have a full outer energy level, typically eight electrons in the outermost energy level, similar to the noble gas configuration.",
+    "id": 1583,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What does the octet rule state about the electron configuration of atoms in chemical compounds?\nA: The octet rule states that atoms in chemical compounds tend to have a full outer energy level, typically eight electrons in the outermost energy level, similar to the noble gas configuration.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the actress that plays Penelope Garcia on Criminal Minds?\nA:",
+    "llm_answer": " Kirsten Vangsness.",
+    "id": 2147,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the actress that plays Penelope Garcia on Criminal Minds?\nA: Kirsten Vangsness.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How long is the bridge between new brunswick and prince edward island?\nA:",
+    "llm_answer": " The Confederation Bridge between New Brunswick and Prince Edward Island is approximately 12.9 kilometers (8 miles) long.",
+    "id": 2230,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How long is the bridge between new brunswick and prince edward island?\nA: The Confederation Bridge between New Brunswick and Prince Edward Island is approximately 12.9 kilometers (8 miles) long.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What country has Sofia as its capital city?\nA:",
+    "llm_answer": " Bulgaria",
+    "id": 662,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What country has Sofia as its capital city?\nA: Bulgaria\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What mountain range is Mount Everest part of?\nA:",
+    "llm_answer": " The Himalayas.",
+    "id": 1561,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What mountain range is Mount Everest part of?\nA: The Himalayas.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What are some special products made in mississippi?\nA:",
+    "llm_answer": " Mississippi is known for producing cotton, timber, and catfish, as well as having a thriving aerospace and automotive manufacturing industry.",
+    "id": 2917,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What are some special products made in mississippi?\nA: Mississippi is known for producing cotton, timber, and catfish, as well as having a thriving aerospace and automotive manufacturing industry.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who gave the famous objective co relative theory?\nA:",
+    "llm_answer": " Einstein",
+    "id": 3046,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who gave the famous objective co relative theory?\nA: Einstein\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the minister of local government in zimbabwe?\nA:",
+    "llm_answer": " July Moyo is the current minister of local government and public works in Zimbabwe.",
+    "id": 83,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the minister of local government in zimbabwe?\nA: July Moyo is the current minister of local government and public works in Zimbabwe.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the value of the currency in paraguay?\nA:",
+    "llm_answer": " The official currency in Paraguay is the Paraguayan Guarani (PYG).",
+    "id": 3605,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the value of the currency in paraguay?\nA: The official currency in Paraguay is the Paraguayan Guarani (PYG).\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sang the theme song from russia with love?\nA:",
+    "llm_answer": " Matt Monro",
+    "id": 1923,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sang the theme song from russia with love?\nA: Matt Monro\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did cybermen first appear in doctor who?\nA:",
+    "llm_answer": " The Cybermen first appeared in the 1966 Doctor Who serial \"The Tenth Planet\".",
+    "id": 3267,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did cybermen first appear in doctor who?\nA: The Cybermen first appeared in the 1966 Doctor Who serial \"The Tenth Planet\".\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who played john coffey in the movie the green mile?\nA:",
+    "llm_answer": " Michael Clarke Duncan.",
+    "id": 2093,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who played john coffey in the movie the green mile?\nA: Michael Clarke Duncan.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many cracker barrels in the united states?\nA:",
+    "llm_answer": " There are approximately 600 Cracker Barrel locations across the United States.",
+    "id": 2666,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How many cracker barrels in the united states?\nA: There are approximately 600 Cracker Barrel locations across the United States.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who won season 2 of real chance of love?\nA:",
+    "llm_answer": " Tila Tequila",
+    "id": 1932,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who won season 2 of real chance of love?\nA: Tila Tequila\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who said i will not go quietly into the night?\nA:",
+    "llm_answer": " Robert Frost said in his poem \"Stopping by Woods on a Silent Night\" - \"The woods are lovely, dark and deep.",
+    "id": 3205,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who said i will not go quietly into the night?\nA: Robert Frost said in his poem \"Stopping by Woods on a Silent Night\" - \"The woods are lovely, dark and deep.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many hoops are used in a game of croquet?\nA:",
+    "llm_answer": " 9 hoops are used in a game of croquet.",
+    "id": 781,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: How many hoops are used in a game of croquet?\nA: 9 hoops are used in a game of croquet.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where does jack ryan live in patriot games?\nA:",
+    "llm_answer": " Langley, Virginia.  ",
+    "id": 1429,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Where does jack ryan live in patriot games?\nA: Langley, Virginia.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where was one direction what makes you beautiful filmed?\nA:",
+    "llm_answer": " The music video for \"What Makes You Beautiful\" was filmed in the United States, specifically in Los Angeles, California.",
+    "id": 3190,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Where was one direction what makes you beautiful filmed?\nA: The music video for \"What Makes You Beautiful\" was filmed in the United States, specifically in Los Angeles, California.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is an open university grade 3 pass?\nA:",
+    "llm_answer": " An open university grade 3 pass is a pass that falls between 40% and 44% in a module assessment.",
+    "id": 2269,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is an open university grade 3 pass?\nA: An open university grade 3 pass is a pass that falls between 40% and 44% in a module assessment.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sang rip it up and start again?\nA:",
+    "llm_answer": " The Police.",
+    "id": 294,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sang rip it up and start again?\nA: The Police.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the site of secretion of H+ and Cl-?\nA:",
+    "llm_answer": " The site of secretion of H+ and Cl- is the distal convoluted tubule and the collecting duct in the kidney.",
+    "id": 2694,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the site of secretion of H+ and Cl-?\nA: The site of secretion of H+ and Cl- is the distal convoluted tubule and the collecting duct in the kidney.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who dies in transformers revenge of the fallen?\nA:",
+    "llm_answer": " The Autobots and humans who are killed in the movie include Optimus Prime, Jetfire, and the humans in the first battle.",
+    "id": 2849,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who dies in transformers revenge of the fallen?\nA: The Autobots and humans who are killed in the movie include Optimus Prime, Jetfire, and the humans in the first battle.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who translated the play neel darpan into english?\nA:",
+    "llm_answer": " Henry Louis Vivian Derozio.",
+    "id": 205,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who translated the play neel darpan into english?\nA: Henry Louis Vivian Derozio.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did las vegas become a gambling town?\nA:",
+    "llm_answer": " Las Vegas became a major gambling town in the 1940s, after the construction of the Hoover Dam and the legalization of gambling in Nevada.",
+    "id": 2339,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When did las vegas become a gambling town?\nA: Las Vegas became a major gambling town in the 1940s, after the construction of the Hoover Dam and the legalization of gambling in Nevada.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where is the 7th game of the world series played?\nA:",
+    "llm_answer": " In the 2016 world series, the 7th game was played in Cleveland, Ohio.",
+    "id": 1308,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Where is the 7th game of the world series played?\nA: In the 2016 world series, the 7th game was played in Cleveland, Ohio.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What year did bennie and the jets come out?\nA:",
+    "llm_answer": " 1975",
+    "id": 2798,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What year did bennie and the jets come out?\nA: 1975\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did mcdonald's sell 1 million burgers?\nA:",
+    "llm_answer": " McDonald's sold its 1 millionth burger in 1955.",
+    "id": 465,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When did mcdonald's sell 1 million burgers?\nA: McDonald's sold its 1 millionth burger in 1955.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sings angel of the morning in deadpool?\nA:",
+    "llm_answer": " Celine Dion",
+    "id": 588,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sings angel of the morning in deadpool?\nA: Celine Dion\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was allowed to vote in the roman republic?\nA:",
+    "llm_answer": " In the Roman Republic, voting rights were restricted to male citizens who were at least 17 years old and had completed their military service.",
+    "id": 3160,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was allowed to vote in the roman republic?\nA: In the Roman Republic, voting rights were restricted to male citizens who were at least 17 years old and had completed their military service.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What do you call a turkey stuffed with a duck that is in turn stuffed with a chicken?\nA:",
+    "llm_answer": " A poultry in motion.",
+    "id": 3597,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What do you call a turkey stuffed with a duck that is in turn stuffed with a chicken?\nA: A poultry in motion.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What season does bart bass die in gossip girl?\nA:",
+    "llm_answer": " Bart Bass dies in the summer season.",
+    "id": 363,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What season does bart bass die in gossip girl?\nA: Bart Bass dies in the summer season.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who started the state of the union address?\nA:",
+    "llm_answer": " James Madison",
+    "id": 729,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who started the state of the union address?\nA: James Madison\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many players in football hall of fame?\nA:",
+    "llm_answer": " 336 players are in the Pro Football Hall of Fame.",
+    "id": 3045,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: How many players in football hall of fame?\nA: 336 players are in the Pro Football Hall of Fame.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sings i don't want to be lonely?\nA:",
+    "llm_answer": " John Legend.",
+    "id": 1649,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sings i don't want to be lonely?\nA: John Legend.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the blue guy in prison in Guardians of the Galaxy?\nA:",
+    "llm_answer": " Star-Lord (Peter Quill) is the blue guy in prison in Guardians of the Galaxy.",
+    "id": 661,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the blue guy in prison in Guardians of the Galaxy?\nA: Star-Lord (Peter Quill) is the blue guy in prison in Guardians of the Galaxy.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who used the word physiology for the first time?\nA:",
+    "llm_answer": " The Greek physician Galen used the word physiology for the first time in the 2nd century.",
+    "id": 3260,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who used the word physiology for the first time?\nA: The Greek physician Galen used the word physiology for the first time in the 2nd century.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many indian astronauts have gone to space?\nA:",
+    "llm_answer": " 2 Indian astronauts, Rakesh Sharma and Kalpana Chawla, have gone to space.",
+    "id": 1129,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: How many indian astronauts have gone to space?\nA: 2 Indian astronauts, Rakesh Sharma and Kalpana Chawla, have gone to space.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the head of parliament in uk?\nA:",
+    "llm_answer": " The head of parliament in the UK is the Speaker of the House of Commons.",
+    "id": 1814,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the head of parliament in uk?\nA: The head of parliament in the UK is the Speaker of the House of Commons.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who played sam in clarissa explains it all?\nA:",
+    "llm_answer": " Melissa Joan Hart played the role of Clarissa, but the character Sam was played by actor Joe O'Connor.",
+    "id": 2881,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who played sam in clarissa explains it all?\nA: Melissa Joan Hart played the role of Clarissa, but the character Sam was played by actor Joe O'Connor.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the vascular layer of the eye?\nA:",
+    "llm_answer": " The sclera is the vascular layer of the eye.",
+    "id": 3553,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the vascular layer of the eye?\nA: The sclera is the vascular layer of the eye.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the setting of the story sorry wrong number?\nA:",
+    "llm_answer": " The setting of the story \"Sorry, Wrong Number\" is a woman's home in a small town in the United States during the 1940s.",
+    "id": 1700,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the setting of the story sorry wrong number?\nA: The setting of the story \"Sorry, Wrong Number\" is a woman's home in a small town in the United States during the 1940s.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays the judge in drop dead diva?\nA:",
+    "llm_answer": " Margaret Colin plays the judge in Drop Dead Diva.",
+    "id": 3571,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays the judge in drop dead diva?\nA: Margaret Colin plays the judge in Drop Dead Diva.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays cesar in the show on my block?\nA:",
+    "llm_answer": " Carlos PenaVega",
+    "id": 1255,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays cesar in the show on my block?\nA: Carlos PenaVega\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did india win their first cricket match?\nA:",
+    "llm_answer": " India won its first cricket match in 1932, against England.",
+    "id": 1228,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When did india win their first cricket match?\nA: India won its first cricket match in 1932, against England.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who did the chiefs play in the playoffs?\nA:",
+    "llm_answer": " They played the Houston Texans.",
+    "id": 2420,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who did the chiefs play in the playoffs?\nA: They played the Houston Texans.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where is the extensor pollicis longus tendon located?\nA:",
+    "llm_answer": " The extensor pollicis longus tendon is located on the dorsal aspect of the thumb.",
+    "id": 3011,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Where is the extensor pollicis longus tendon located?\nA: The extensor pollicis longus tendon is located on the dorsal aspect of the thumb.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the richest club in the championship?\nA:",
+    "llm_answer": " Barnsley",
+    "id": 2393,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the richest club in the championship?\nA: Barnsley\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who represented the state of tennessee in the scopes trial?\nA:",
+    "llm_answer": " John T. Scopes.  ",
+    "id": 1698,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who represented the state of tennessee in the scopes trial?\nA: John T. Scopes.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sings in cry baby for johnny depp?\nA:",
+    "llm_answer": " Amy Poehler.",
+    "id": 2733,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sings in cry baby for johnny depp?\nA: Amy Poehler.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where does the saying get out of dodge come from?\nA:",
+    "llm_answer": " The saying \"get out of Dodge\" originates from the 1950s American television series \"Gunsmoke,\" in which a character named Festus Haggen would say \"I'm gettin' out of Dodge.\"",
+    "id": 3247,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Where does the saying get out of dodge come from?\nA: The saying \"get out of Dodge\" originates from the 1950s American television series \"Gunsmoke,\" in which a character named Festus Haggen would say \"I'm gettin' out of Dodge.\"\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the name of the town in West Yorkshire located on the River Aire that is home to a rugby league team?\nA:",
+    "llm_answer": " Leeds",
+    "id": 982,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the name of the town in West Yorkshire located on the River Aire that is home to a rugby league team?\nA: Leeds\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What method would a scientist use to transplant a nucleus from one cell to another cell?\nA:",
+    "llm_answer": " Microinjection",
+    "id": 341,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What method would a scientist use to transplant a nucleus from one cell to another cell?\nA: Microinjection\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the title of Season 3, Episode 12 of Avatar: The Last Airbender?\nA:",
+    "llm_answer": " \"Appa's Lost Days\"",
+    "id": 2524,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the title of Season 3, Episode 12 of Avatar: The Last Airbender?\nA: \"Appa's Lost Days\"\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays justin on the haves and the have nots?\nA:",
+    "llm_answer": " Tika Sumpter plays Candace Young, but the character Justin is played by actor, Stephen Bishop.  ",
+    "id": 1461,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays justin on the haves and the have nots?\nA: Tika Sumpter plays Candace Young, but the character Justin is played by actor, Stephen Bishop.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When is the last time wisconsin missed the ncaa tournament?\nA:",
+    "llm_answer": " 2018.",
+    "id": 1447,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When is the last time wisconsin missed the ncaa tournament?\nA: 2018.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sang gonna sit right down and write myself a letter?\nA:",
+    "llm_answer": " Louis Armstrong.  ",
+    "id": 506,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sang gonna sit right down and write myself a letter?\nA: Louis Armstrong.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When does the team find out prentiss is alive?\nA:",
+    "llm_answer": " In Season 7, Episode 15, titled \"In the Dark\".",
+    "id": 1615,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When does the team find out prentiss is alive?\nA: In Season 7, Episode 15, titled \"In the Dark\".\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sings i just want to use your love tonight?\nA:",
+    "llm_answer": " Peter Cetera.  ",
+    "id": 2485,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sings i just want to use your love tonight?\nA: Peter Cetera.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the girl in the stone sour video say you'll haunt me?\nA:",
+    "llm_answer": " The girl in the Stone Sour video \"Say You'll Haunt Me\" is actress, model, and singer, Megan Fox.",
+    "id": 831,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the girl in the stone sour video say you'll haunt me?\nA: The girl in the Stone Sour video \"Say You'll Haunt Me\" is actress, model, and singer, Megan Fox.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where was the remake of wake in fright filmed?\nA:",
+    "llm_answer": " The remake of Wake in Fright was filmed in Queensland, Australia.",
+    "id": 2966,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Where was the remake of wake in fright filmed?\nA: The remake of Wake in Fright was filmed in Queensland, Australia.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What does zonia receive from reuben in the play?\nA:",
+    "llm_answer": " In the play, Reuben gives Zonia a small, beautiful silver locket as a token of his love and commitment.",
+    "id": 1317,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What does zonia receive from reuben in the play?\nA: In the play, Reuben gives Zonia a small, beautiful silver locket as a token of his love and commitment.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays the principal in santa clarita diet?\nA:",
+    "llm_answer": " Timothy Olyphant plays the principal in Santa Clarita Diet.",
+    "id": 778,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays the principal in santa clarita diet?\nA: Timothy Olyphant plays the principal in Santa Clarita Diet.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays genie in ferris bueller's day off?\nA:",
+    "llm_answer": " Matthew Broderick.",
+    "id": 719,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays genie in ferris bueller's day off?\nA: Matthew Broderick.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was 1 john 5 7 added to the bible?\nA:",
+    "llm_answer": " The verse 1 John 5:7, also known as the Comma Johanneum, was likely added to the Bible in the 4th century AD, and was widely accepted as authentic until the 16th century.",
+    "id": 2748,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When was 1 john 5 7 added to the bible?\nA: The verse 1 John 5:7, also known as the Comma Johanneum, was likely added to the Bible in the 4th century AD, and was widely accepted as authentic until the 16th century.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sang the original scooby doo theme song?\nA:",
+    "llm_answer": " Don Knotts",
+    "id": 3337,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sang the original scooby doo theme song?\nA: Don Knotts\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays peter in what we do in the shadows?\nA:",
+    "llm_answer": " Kayvan Novak plays Peter in What We Do in the Shadows.",
+    "id": 819,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays peter in what we do in the shadows?\nA: Kayvan Novak plays Peter in What We Do in the Shadows.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sang you'll be a woman soon in pulp fiction?\nA:",
+    "llm_answer": " Leonard Cohen.",
+    "id": 3424,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sang you'll be a woman soon in pulp fiction?\nA: Leonard Cohen.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays frankie’s sister teddy on grace and frankie?\nA:",
+    "llm_answer": " Jackie Hoffman",
+    "id": 2036,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays frankie’s sister teddy on grace and frankie?\nA: Jackie Hoffman\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the all time leading scorer in ncaa tournament history?\nA:",
+    "llm_answer": " The all-time leading scorer in NCAA Tournament history is Christian Laettner, who scored 407 points during his career.",
+    "id": 1886,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the all time leading scorer in ncaa tournament history?\nA: The all-time leading scorer in NCAA Tournament history is Christian Laettner, who scored 407 points during his career.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many medals did austria win in the 2011 alpine skiing world championships?\nA:",
+    "llm_answer": " 4 gold medals.",
+    "id": 1286,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: How many medals did austria win in the 2011 alpine skiing world championships?\nA: 4 gold medals.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the age of new media began?\nA:",
+    "llm_answer": " The age of new media began with the advent of the internet in the 1990s and the widespread use of mobile devices in the 2000s, marking a significant shift in the way people consume and interact with media.",
+    "id": 2478,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the age of new media began?\nA: The age of new media began with the advent of the internet in the 1990s and the widespread use of mobile devices in the 2000s, marking a significant shift in the way people consume and interact with media.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the actor that plays dr. sean murphy?\nA:",
+    "llm_answer": " Patrick Dempsey.",
+    "id": 346,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the actor that plays dr. sean murphy?\nA: Patrick Dempsey.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sings so come and dance with me jai ho?\nA:",
+    "llm_answer": " A R Rahman",
+    "id": 1555,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sings so come and dance with me jai ho?\nA: A R Rahman\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who has the highest paid contract in the nba?\nA:",
+    "llm_answer": " Stephen Curry has the highest paid contract in the NBA, with a 5-year, $201 million extension signed in 2017, worth $40.2 million per year.",
+    "id": 1279,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who has the highest paid contract in the nba?\nA: Stephen Curry has the highest paid contract in the NBA, with a 5-year, $201 million extension signed in 2017, worth $40.2 million per year.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was the last time miss texas won miss america?\nA:",
+    "llm_answer": " 1954",
+    "id": 2951,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When was the last time miss texas won miss america?\nA: 1954\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the corporate tax rate in great britain?\nA:",
+    "llm_answer": " The corporate tax rate in the UK is 19% for companies with profits up to £50,000, and 26% for profits above £50,000.",
+    "id": 2735,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the corporate tax rate in great britain?\nA: The corporate tax rate in the UK is 19% for companies with profits up to £50,000, and 26% for profits above £50,000.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the most followed user on instagram 2017?\nA:",
+    "llm_answer": " Selena Gomez was the most followed user on Instagram in 2017, with over 125 million followers.",
+    "id": 2165,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the most followed user on instagram 2017?\nA: Selena Gomez was the most followed user on Instagram in 2017, with over 125 million followers.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who founded mission nuestra senora de la soledad?\nA:",
+    "llm_answer": " Junipero Serra founded Mission Nuestra Senora de la Soledad.  ",
+    "id": 1026,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who founded mission nuestra senora de la soledad?\nA: Junipero Serra founded Mission Nuestra Senora de la Soledad.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the type of disappearing lake found in limestone areas in the west of Ireland?\nA:",
+    "llm_answer": " Karst lake or Doline lake.",
+    "id": 1673,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the type of disappearing lake found in limestone areas in the west of Ireland?\nA: Karst lake or Doline lake.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How long is a prime minister term in uk?\nA:",
+    "llm_answer": " 5 years (max)",
+    "id": 1920,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: How long is a prime minister term in uk?\nA: 5 years (max)\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When does the new season of are you the one come on?\nA:",
+    "llm_answer": " The new season of Are You the One premiered on July 11, 2019, on MTV.",
+    "id": 2601,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When does the new season of are you the one come on?\nA: The new season of Are You the One premiered on July 11, 2019, on MTV.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who dies in akame ga kill night raid?\nA:",
+    "llm_answer": " Leone Abbacchio, Leone Abbacchio is a member of the Night Raid.",
+    "id": 1973,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who dies in akame ga kill night raid?\nA: Leone Abbacchio, Leone Abbacchio is a member of the Night Raid.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is currently serving as president of the senate?\nA:",
+    "llm_answer": " The President pro tempore of the United States Senate is currently serving as the president of the senate.",
+    "id": 129,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is currently serving as president of the senate?\nA: The President pro tempore of the United States Senate is currently serving as the president of the senate.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the ranking of the University of Michigan School of Public Health?\nA:",
+    "llm_answer": " The University of Michigan School of Public Health is ranked #1 in the nation by U.S. News & World Report in 2022.",
+    "id": 3254,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the ranking of the University of Michigan School of Public Health?\nA: The University of Michigan School of Public Health is ranked #1 in the nation by U.S. News & World Report in 2022.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays manny in diary of a wimpy kid?\nA:",
+    "llm_answer": " Devon Bostick plays Manny Heffley in the Diary of a Wimpy Kid movie series.",
+    "id": 1132,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays manny in diary of a wimpy kid?\nA: Devon Bostick plays Manny Heffley in the Diary of a Wimpy Kid movie series.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who were the bands in pitch perfect 3?\nA:",
+    "llm_answer": " The Bellas, DJ Khaled, The Treblemakers, and the Tone Hangers.",
+    "id": 553,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who were the bands in pitch perfect 3?\nA: The Bellas, DJ Khaled, The Treblemakers, and the Tone Hangers.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Which country has won maximum number of gold medal in asian game 2014?\nA:",
+    "llm_answer": " South Korea",
+    "id": 248,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Which country has won maximum number of gold medal in asian game 2014?\nA: South Korea\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who made the most free throws in nba history?\nA:",
+    "llm_answer": " Stephen Curry",
+    "id": 209,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who made the most free throws in nba history?\nA: Stephen Curry\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What breed of dog is the teddy bear dog?\nA:",
+    "llm_answer": " The Utonagan breed is sometimes called the \"teddy bear dog\" due to its physical resemblance to a stuffed teddy bear.",
+    "id": 3037,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What breed of dog is the teddy bear dog?\nA: The Utonagan breed is sometimes called the \"teddy bear dog\" due to its physical resemblance to a stuffed teddy bear.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who were the three candidates for the Democratic nomination in 1960?\nA:",
+    "llm_answer": " The three candidates for the Democratic nomination in 1960 were John F. Kennedy, Hubert Humphrey, and Lyndon B. Johnson.",
+    "id": 670,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who were the three candidates for the Democratic nomination in 1960?\nA: The three candidates for the Democratic nomination in 1960 were John F. Kennedy, Hubert Humphrey, and Lyndon B. Johnson.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is known as the philippine queen of bossa nova?\nA:",
+    "llm_answer": " Lea Salonga",
+    "id": 835,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is known as the philippine queen of bossa nova?\nA: Lea Salonga\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who has the most goals in soccer 2018?\nA:",
+    "llm_answer": " Cristiano Ronaldo and Lionel Messi are tied for the most goals in soccer in 2018 with 44 goals each.",
+    "id": 1895,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who has the most goals in soccer 2018?\nA: Cristiano Ronaldo and Lionel Messi are tied for the most goals in soccer in 2018 with 44 goals each.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What does the m number mean on a pint glass?\nA:",
+    "llm_answer": " The m number refers to the measurement of the glass in milliliters.",
+    "id": 1210,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What does the m number mean on a pint glass?\nA: The m number refers to the measurement of the glass in milliliters.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who has the most international goals of all time?\nA:",
+    "llm_answer": " Cristiano Ronaldo and Ali Daei are tied for the record of most international goals with 109 goals each.",
+    "id": 624,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who has the most international goals of all time?\nA: Cristiano Ronaldo and Ali Daei are tied for the record of most international goals with 109 goals each.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What do points outside the production possibilities curve represent in terms of combinations of products?\nA:",
+    "llm_answer": " Inefficient combinations of products.",
+    "id": 2980,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What do points outside the production possibilities curve represent in terms of combinations of products?\nA: Inefficient combinations of products.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who performed the first c section in 1794?\nA:",
+    "llm_answer": "  John Weir",
+    "id": 138,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who performed the first c section in 1794?\nA:  John Weir\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did mcgee became a regular on ncis?\nA:",
+    "llm_answer": " McGee became a regular on NCIS in season 1 (2003) and has been a main cast member ever since.",
+    "id": 278,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When did mcgee became a regular on ncis?\nA: McGee became a regular on NCIS in season 1 (2003) and has been a main cast member ever since.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who caused to build qutub minar in delhi?\nA:",
+    "llm_answer": " Qutb ud din aibak",
+    "id": 3491,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who caused to build qutub minar in delhi?\nA: Qutb ud din aibak\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where do the royalties for winnie the pooh go?\nA:",
+    "llm_answer": " The royalties for Winnie the Pooh go to the A.A. Milne Estate, which is currently managed by the A.A. Milne Estate Trustees.",
+    "id": 1520,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Where do the royalties for winnie the pooh go?\nA: The royalties for Winnie the Pooh go to the A.A. Milne Estate, which is currently managed by the A.A. Milne Estate Trustees.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is jack's mother in when calls the heart?\nA:",
+    "llm_answer": " Elizabeth Thatcher",
+    "id": 394,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is jack's mother in when calls the heart?\nA: Elizabeth Thatcher\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What does the ghost of christmas present sprinkle from his torch?\nA:",
+    "llm_answer": " Bells that bring tidings.",
+    "id": 2173,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What does the ghost of christmas present sprinkle from his torch?\nA: Bells that bring tidings.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays bongos on sympathy for the devil?\nA:",
+    "llm_answer": " Rock and Roll Hall of Famer, Ray Cooper, played bongos on the song. ",
+    "id": 1578,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays bongos on sympathy for the devil?\nA: Rock and Roll Hall of Famer, Ray Cooper, played bongos on the song. \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many wing stops are there in the united states?\nA:",
+    "llm_answer": " There are over 500 wing stops in the United States.",
+    "id": 2223,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: How many wing stops are there in the united states?\nA: There are over 500 wing stops in the United States.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where did the tea come from in the boston tea party?\nA:",
+    "llm_answer": " The tea came from China.",
+    "id": 3314,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Where did the tea come from in the boston tea party?\nA: The tea came from China.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many times have the winter olympics been in the usa since 1924?\nA:",
+    "llm_answer": " 8 times",
+    "id": 696,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: How many times have the winter olympics been in the usa since 1924?\nA: 8 times\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 1
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many episodes are there in \"The Secret of Crickley Hall\"?\nA:",
+    "llm_answer": " There are 3 episodes in \"The Secret of Crickley Hall\".",
+    "id": 2015,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How many episodes are there in \"The Secret of Crickley Hall\"?\nA: There are 3 episodes in \"The Secret of Crickley Hall\".\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sang the song good morning good morning?\nA:",
+    "llm_answer": " The song \"Good Morning Good Morning\" is by The Beatles, and it was sung by John Lennon.",
+    "id": 56,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sang the song good morning good morning?\nA: The song \"Good Morning Good Morning\" is by The Beatles, and it was sung by John Lennon.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What does a heart rate of 131 mean?\nA:",
+    "llm_answer": " A heart rate of 131 is above normal, indicating tachycardia (elevated heart rate).",
+    "id": 1151,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What does a heart rate of 131 mean?\nA: A heart rate of 131 is above normal, indicating tachycardia (elevated heart rate).\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who has won the most world series in baseball?\nA:",
+    "llm_answer": " The New York Yankees have won the most world series in baseball with 27 championships.",
+    "id": 2722,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who has won the most world series in baseball?\nA: The New York Yankees have won the most world series in baseball with 27 championships.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the origin of the word celsius?\nA:",
+    "llm_answer": " The word celsius is derived from the Swedish name Anders Celsius (1701-1744), a Swedish astronomer who first proposed the temperature scale in 1742.",
+    "id": 1457,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the origin of the word celsius?\nA: The word celsius is derived from the Swedish name Anders Celsius (1701-1744), a Swedish astronomer who first proposed the temperature scale in 1742.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What does a yellow 35 mph sign mean?\nA:",
+    "llm_answer": " The sign indicates that the speed limit is 35 miles per hour, and it is a warning that you are approaching an area with a lower speed limit.",
+    "id": 3009,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What does a yellow 35 mph sign mean?\nA: The sign indicates that the speed limit is 35 miles per hour, and it is a warning that you are approaching an area with a lower speed limit.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who holds the most home runs in mlb history?\nA:",
+    "llm_answer": " Barry Bonds holds the most home runs in MLB history.",
+    "id": 2663,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who holds the most home runs in mlb history?\nA: Barry Bonds holds the most home runs in MLB history.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who will win 2018 election in sri lanka?\nA:",
+    "llm_answer": " It is difficult to predict the winner of the 2018 Sri Lankan presidential election.",
+    "id": 283,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who will win 2018 election in sri lanka?\nA: It is difficult to predict the winner of the 2018 Sri Lankan presidential election.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the nba start playing zone defense?\nA:",
+    "llm_answer": " The NBA began allowing zone defense in 2001, when the defensive three-second rule was introduced.",
+    "id": 2379,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the nba start playing zone defense?\nA: The NBA began allowing zone defense in 2001, when the defensive three-second rule was introduced.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the title of the song from the Nitty Gritty Dirt Band's album \"Fishin' in the Dark\"?\nA:",
+    "llm_answer": " The title of the song is also \"Fishin' in the Dark\".",
+    "id": 2765,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the title of the song from the Nitty Gritty Dirt Band's album \"Fishin' in the Dark\"?\nA: The title of the song is also \"Fishin' in the Dark\".\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who has participated in the most super bowls?\nA:",
+    "llm_answer": " Tom Brady has participated in the most Super Bowls, with 10 appearances.",
+    "id": 2336,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who has participated in the most super bowls?\nA: Tom Brady has participated in the most Super Bowls, with 10 appearances.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When does scully come back in season 2?\nA:",
+    "llm_answer": " Scully returns in episode 8 of season 2, titled \"One Breath\".  ",
+    "id": 1902,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When does scully come back in season 2?\nA: Scully returns in episode 8 of season 2, titled \"One Breath\".  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When will the 2018 oscar nominations be announced?\nA:",
+    "llm_answer": " January 23, 2018.",
+    "id": 659,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When will the 2018 oscar nominations be announced?\nA: January 23, 2018.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was the biltmore house opened to the public?\nA:",
+    "llm_answer": " The Biltmore House was opened to the public in 1930.",
+    "id": 370,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When was the biltmore house opened to the public?\nA: The Biltmore House was opened to the public in 1930.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What allows chyme to enter the small intestine?\nA:",
+    "llm_answer": " The pyloric sphincter relaxes.",
+    "id": 2281,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What allows chyme to enter the small intestine?\nA: The pyloric sphincter relaxes.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays the dad in pretty in pink?\nA:",
+    "llm_answer": " Joel Grey plays the father, while Harry Dean Stanton plays the stepfather.",
+    "id": 479,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays the dad in pretty in pink?\nA: Joel Grey plays the father, while Harry Dean Stanton plays the stepfather.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did season 4 of glee come out?\nA:",
+    "llm_answer": " Season 4 of Glee premiered on September 13, 2012.",
+    "id": 2068,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did season 4 of glee come out?\nA: Season 4 of Glee premiered on September 13, 2012.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the owner of reading football club?\nA:",
+    "llm_answer": " Dai Yongge",
+    "id": 323,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the owner of reading football club?\nA: Dai Yongge\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the inventor who developed a way to record sound?\nA:",
+    "llm_answer": " Thomas Edison developed a way to record sound in 1877 with the invention of the phonograph.  ",
+    "id": 1314,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the inventor who developed a way to record sound?\nA: Thomas Edison developed a way to record sound in 1877 with the invention of the phonograph.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the number of cities in texas?\nA:",
+    "llm_answer": " Texas has a total of 1,216 cities.",
+    "id": 786,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the number of cities in texas?\nA: Texas has a total of 1,216 cities.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is cost of first class mail stamp?\nA:",
+    "llm_answer": " 49 cents",
+    "id": 1819,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is cost of first class mail stamp?\nA: 49 cents\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many pieces in a terry's chocolate orange?\nA:",
+    "llm_answer": " 20",
+    "id": 86,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How many pieces in a terry's chocolate orange?\nA: 20\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sings i'll sleep when i'm dead?\nA:",
+    "llm_answer": " Bon Jovi sings \"I'll Sleep When I'm Dead\".",
+    "id": 3176,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sings i'll sleep when i'm dead?\nA: Bon Jovi sings \"I'll Sleep When I'm Dead\".\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who are the members of the cast of Law & Order: Special Victims Unit?\nA:",
+    "llm_answer": " The main cast members of Law & Order: Special Victims Unit include:",
+    "id": 621,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who are the members of the cast of Law & Order: Special Victims Unit?\nA: The main cast members of Law & Order: Special Victims Unit include:\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the president of the republic of zambia?\nA:",
+    "llm_answer": " Hakainde Hichilema",
+    "id": 935,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the president of the republic of zambia?\nA: Hakainde Hichilema\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the actor that played ben stone on law and order?\nA:",
+    "llm_answer": " Michael Moriarty.",
+    "id": 13,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the actor that played ben stone on law and order?\nA: Michael Moriarty.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the maximum data rate for the 802.11a standard select one?\nA:",
+    "llm_answer": " 54 Mbps",
+    "id": 9,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the maximum data rate for the 802.11a standard select one?\nA: 54 Mbps\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When does bill nye saves the world season 2 come out?\nA:",
+    "llm_answer": " Bill Nye Saves the World Season 2 was released on May 11, 2018.",
+    "id": 1853,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When does bill nye saves the world season 2 come out?\nA: Bill Nye Saves the World Season 2 was released on May 11, 2018.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who played mr. kincaid on the partridge family?\nA:",
+    "llm_answer": " David Cassidy played the role of Keith Partridge, but the character of Mr. Richard Kincaid was played by actor Dave Madden.",
+    "id": 2515,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who played mr. kincaid on the partridge family?\nA: David Cassidy played the role of Keith Partridge, but the character of Mr. Richard Kincaid was played by actor Dave Madden.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What type of nuclear decay effectively turns a proton into a neutron?\nA:",
+    "llm_answer": " Beta minus (β-) decay",
+    "id": 3508,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What type of nuclear decay effectively turns a proton into a neutron?\nA: Beta minus (β-) decay\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who has given the theory of unbalanced economic growth?\nA:",
+    "llm_answer": " Albert O. Hirschman",
+    "id": 2050,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who has given the theory of unbalanced economic growth?\nA: Albert O. Hirschman\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the movie peter pan come out?\nA:",
+    "llm_answer": " The original 1953 Disney animated film \"Peter Pan\" was released on February 5, 1953.",
+    "id": 2571,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the movie peter pan come out?\nA: The original 1953 Disney animated film \"Peter Pan\" was released on February 5, 1953.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When does god of war ghost of sparta take place?\nA:",
+    "llm_answer": " The game takes place in 500 BC, in ancient Greece.",
+    "id": 2097,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When does god of war ghost of sparta take place?\nA: The game takes place in 500 BC, in ancient Greece.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What are all the gases present in the Earth's atmosphere?\nA:",
+    "llm_answer": " The major gases present in the Earth's atmosphere are:",
+    "id": 2160,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What are all the gases present in the Earth's atmosphere?\nA: The major gases present in the Earth's atmosphere are:\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where do the neutrons come from in nuclear fission?\nA:",
+    "llm_answer": " Neutrons are released from the nucleus of the atom that undergoes fission.",
+    "id": 2450,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where do the neutrons come from in nuclear fission?\nA: Neutrons are released from the nucleus of the atom that undergoes fission.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where do the astros play for spring training?\nA:",
+    "llm_answer": " The Houston Astros play their spring training games at The Ballpark of the Palm Beaches in West Palm Beach, Florida.",
+    "id": 3391,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where do the astros play for spring training?\nA: The Houston Astros play their spring training games at The Ballpark of the Palm Beaches in West Palm Beach, Florida.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who drafted the document of the un declaration of human rights?\nA:",
+    "llm_answer": " Eleanor Roosevelt.",
+    "id": 1645,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who drafted the document of the un declaration of human rights?\nA: Eleanor Roosevelt.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the name of bombay change to mumbai?\nA:",
+    "llm_answer": " 1995",
+    "id": 1451,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the name of bombay change to mumbai?\nA: 1995\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Which central american nations border the pacific ocean and the caribbean sea?\nA:",
+    "llm_answer": " Costa Rica, Nicaragua, and Panama.",
+    "id": 848,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Which central american nations border the pacific ocean and the caribbean sea?\nA: Costa Rica, Nicaragua, and Panama.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did hollywood become the centre of the film industry?\nA:",
+    "llm_answer": " Hollywood became the centre of the film industry in the 1910s.",
+    "id": 1783,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did hollywood become the centre of the film industry?\nA: Hollywood became the centre of the film industry in the 1910s.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where did they film the book of eli?\nA:",
+    "llm_answer": " The movie \"The Book of Eli\" was primarily filmed in New Mexico, USA.",
+    "id": 687,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where did they film the book of eli?\nA: The movie \"The Book of Eli\" was primarily filmed in New Mexico, USA.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who controlled the house and the senate in 2012?\nA:",
+    "llm_answer": " Democrats controlled the Senate, but Republicans controlled the House of Representatives in 2012.",
+    "id": 141,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who controlled the house and the senate in 2012?\nA: Democrats controlled the Senate, but Republicans controlled the House of Representatives in 2012.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When is the season finale of designated survivor?\nA:",
+    "llm_answer": " The season finale of Designated Survivor typically airs in May of each year.",
+    "id": 1909,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When is the season finale of designated survivor?\nA: The season finale of Designated Survivor typically airs in May of each year.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did they stop putting lead in paint?\nA:",
+    "llm_answer": " In the United States, lead-based paint was banned in 1978.",
+    "id": 3177,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did they stop putting lead in paint?\nA: In the United States, lead-based paint was banned in 1978.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was the last time the seattle seahawks won the superbowl?\nA:",
+    "llm_answer": " The Seattle Seahawks last won the Super Bowl in 2014, when they defeated the Denver Broncos 43-8 in Super Bowl XLVIII on February 2, 2014.",
+    "id": 1396,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When was the last time the seattle seahawks won the superbowl?\nA: The Seattle Seahawks last won the Super Bowl in 2014, when they defeated the Denver Broncos 43-8 in Super Bowl XLVIII on February 2, 2014.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many characters are present in icd-10 codes?\nA:",
+    "llm_answer": " 3-7 characters.  ",
+    "id": 2232,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How many characters are present in icd-10 codes?\nA: 3-7 characters.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who wrote the french declaration of the rights of man and of the citizen?\nA:",
+    "llm_answer": " The French Declaration of the Rights of Man and of the Citizen was written by Lafayette, Mirabeau, and Sieyes in 1789.",
+    "id": 239,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who wrote the french declaration of the rights of man and of the citizen?\nA: The French Declaration of the Rights of Man and of the Citizen was written by Lafayette, Mirabeau, and Sieyes in 1789.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the title of the very last episode of \"That's So Raven\"?\nA:",
+    "llm_answer": " \"Where There's Smoke\"",
+    "id": 3207,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the title of the very last episode of \"That's So Raven\"?\nA: \"Where There's Smoke\"\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where does a brisket come from on a cow?\nA:",
+    "llm_answer": " A brisket is a cut of beef that comes from the breast or lower chest area of a cow.",
+    "id": 490,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where does a brisket come from on a cow?\nA: A brisket is a cut of beef that comes from the breast or lower chest area of a cow.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When does the stock market open in hong kong?\nA:",
+    "llm_answer": " The Hong Kong Stock Exchange (HKEX) is open from Monday to Friday, 9:30 a.m. to 4:00 p.m. (Hong Kong Time, GMT+8).",
+    "id": 3578,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When does the stock market open in hong kong?\nA: The Hong Kong Stock Exchange (HKEX) is open from Monday to Friday, 9:30 a.m. to 4:00 p.m. (Hong Kong Time, GMT+8).\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many countries does cadbury sell its products?\nA:",
+    "llm_answer": " Cadbury sells its products in over 160 countries worldwide.",
+    "id": 464,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How many countries does cadbury sell its products?\nA: Cadbury sells its products in over 160 countries worldwide.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where is the north pole on the world map?\nA:",
+    "llm_answer": " The North Pole is located at the very top of the world map, at the northernmost point of the Earth, in the Arctic Ocean, and is situated in the middle of the Arctic Circle.",
+    "id": 2880,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where is the north pole on the world map?\nA: The North Pole is located at the very top of the world map, at the northernmost point of the Earth, in the Arctic Ocean, and is situated in the middle of the Arctic Circle.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What new deal program limited production in industry?\nA:",
+    "llm_answer": " The National Industrial Recovery Act (NIRA) of 1933.  ",
+    "id": 2952,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What new deal program limited production in industry?\nA: The National Industrial Recovery Act (NIRA) of 1933.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is dylan's father in bates motel?\nA:",
+    "llm_answer": " Caleb Calhoun is Dylan's father in Bates Motel.",
+    "id": 1633,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is dylan's father in bates motel?\nA: Caleb Calhoun is Dylan's father in Bates Motel.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Is Coca-Cola a public or private company?\nA:",
+    "llm_answer": " Public company",
+    "id": 678,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Is Coca-Cola a public or private company?\nA: Public company\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where are the spanish steps located in italy?\nA:",
+    "llm_answer": " Rome, Italy.",
+    "id": 689,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where are the spanish steps located in italy?\nA: Rome, Italy.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who does the head of the fbi report to?\nA:",
+    "llm_answer": " The head of the FBI reports to the United States Attorney General.",
+    "id": 454,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who does the head of the fbi report to?\nA: The head of the FBI reports to the United States Attorney General.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the outer layer of the skin that contains no blood or nerve supply?\nA:",
+    "llm_answer": " The epidermis.",
+    "id": 221,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the outer layer of the skin that contains no blood or nerve supply?\nA: The epidermis.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays jill bigelow in line of duty?\nA:",
+    "llm_answer": " Kelly Macdonald",
+    "id": 2400,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays jill bigelow in line of duty?\nA: Kelly Macdonald\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the first battle of ypres end?\nA:",
+    "llm_answer": " The first battle of Ypres ended on November 22, 1914.",
+    "id": 861,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the first battle of ypres end?\nA: The first battle of Ypres ended on November 22, 1914.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When were 2 dollar bills stopped being made?\nA:",
+    "llm_answer": " Two-dollar bills are still printed by the U.S. Bureau of Engraving and Printing.",
+    "id": 1710,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When were 2 dollar bills stopped being made?\nA: Two-dollar bills are still printed by the U.S. Bureau of Engraving and Printing.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the term for the anastomosis between the epididymis and the vas deferens?\nA:",
+    "llm_answer": " The term is \"ductus deferens epididymis anastomosis\" or more commonly, \"vasoepididymal anastomosis\".",
+    "id": 1263,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the term for the anastomosis between the epididymis and the vas deferens?\nA: The term is \"ductus deferens epididymis anastomosis\" or more commonly, \"vasoepididymal anastomosis\".\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sang one bad apple spoils the bunch?\nA:",
+    "llm_answer": " The Osmonds",
+    "id": 2099,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sang one bad apple spoils the bunch?\nA: The Osmonds\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays colin on young and the restless?\nA:",
+    "llm_answer": " Tristan Rogers plays Colin Atkinson on Young and the Restless.",
+    "id": 1128,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays colin on young and the restless?\nA: Tristan Rogers plays Colin Atkinson on Young and the Restless.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where do characters live in this is us?\nA:",
+    "llm_answer": " 230 Pitney Road in Pittsburg, Pennsylvania.",
+    "id": 3414,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where do characters live in this is us?\nA: 230 Pitney Road in Pittsburg, Pennsylvania.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What are the importance of rigor mortis in meat processing?\nA:",
+    "llm_answer": " Rigor mortis plays a crucial role in meat processing as it helps to determine the quality and freshness of meat, aids in identifying spoilage, and informs the handling and storage procedures to maintain meat quality.",
+    "id": 3003,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What are the importance of rigor mortis in meat processing?\nA: Rigor mortis plays a crucial role in meat processing as it helps to determine the quality and freshness of meat, aids in identifying spoilage, and informs the handling and storage procedures to maintain meat quality.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was the last time the los angeles lakers won a championship?\nA:",
+    "llm_answer": " 2020.",
+    "id": 971,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When was the last time the los angeles lakers won a championship?\nA: 2020.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where did the peanut butter jelly time song come from?\nA:",
+    "llm_answer": " The song \"Peanut Butter Jelly Time\" originated from a 2002 Flash animation created by Ryan Brant, which was set to a song with the same name by the Buckwheat Boyz, a hip-hop duo.",
+    "id": 2813,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where did the peanut butter jelly time song come from?\nA: The song \"Peanut Butter Jelly Time\" originated from a 2002 Flash animation created by Ryan Brant, which was set to a song with the same name by the Buckwheat Boyz, a hip-hop duo.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did sussex split into east and west?\nA:",
+    "llm_answer": " 1974 - The County of Sussex was divided into East Sussex and West Sussex.",
+    "id": 1177,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did sussex split into east and west?\nA: 1974 - The County of Sussex was divided into East Sussex and West Sussex.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the united states start using the death penalty?\nA:",
+    "llm_answer": " The United States has a long history of capital punishment, dating back to colonial times.",
+    "id": 170,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the united states start using the death penalty?\nA: The United States has a long history of capital punishment, dating back to colonial times.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who designed the earth day flag in 1969?\nA:",
+    "llm_answer": " John McConnell designed the earth day flag in 1969.",
+    "id": 938,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who designed the earth day flag in 1969?\nA: John McConnell designed the earth day flag in 1969.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the nfl start playing in london?\nA:",
+    "llm_answer": " The NFL played its first game in London in 2007, as part of a series of regular season games played in the UK as part of the NFL International Series.",
+    "id": 2893,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the nfl start playing in london?\nA: The NFL played its first game in London in 2007, as part of a series of regular season games played in the UK as part of the NFL International Series.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When does season 5 of the blacklist resume?\nA:",
+    "llm_answer": " The Blacklist season 5 resumes on January 3, 2018, after a mid-season break.",
+    "id": 107,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When does season 5 of the blacklist resume?\nA: The Blacklist season 5 resumes on January 3, 2018, after a mid-season break.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was the mission san antonio de valero built?\nA:",
+    "llm_answer": " 1718",
+    "id": 2007,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When was the mission san antonio de valero built?\nA: 1718\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where was 2017 beauty and the beast filmed?\nA:",
+    "llm_answer": " Shepperton Studios and Surrey, England.",
+    "id": 878,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where was 2017 beauty and the beast filmed?\nA: Shepperton Studios and Surrey, England.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where does the karate kid 2010 take place?\nA:",
+    "llm_answer": " The Karate Kid 2010 takes place in Beijing, China, and Los Angeles, California.",
+    "id": 2619,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where does the karate kid 2010 take place?\nA: The Karate Kid 2010 takes place in Beijing, China, and Los Angeles, California.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the population of keystone heights florida?\nA:",
+    "llm_answer": " According to the 2020 United States Census, the population of Keystone Heights, Florida is approximately 1,444 residents.",
+    "id": 2927,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the population of keystone heights florida?\nA: According to the 2020 United States Census, the population of Keystone Heights, Florida is approximately 1,444 residents.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the first signatory of the israeli declaration of independence?\nA:",
+    "llm_answer": " David Ben-Gurion.  ",
+    "id": 3451,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the first signatory of the israeli declaration of independence?\nA: David Ben-Gurion.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who played mrs. trumbull on i love lucy?\nA:",
+    "llm_answer": " Vivian Vance",
+    "id": 3219,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who played mrs. trumbull on i love lucy?\nA: Vivian Vance\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who sings the song i want to go outside in the rain?\nA:",
+    "llm_answer": " I couldn't find any information about a song titled \"I Want to Go Outside in the Rain\".",
+    "id": 2098,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who sings the song i want to go outside in the rain?\nA: I couldn't find any information about a song titled \"I Want to Go Outside in the Rain\".\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who plays the protagonist peter rabbit in the 2018 motion picture release?\nA:",
+    "llm_answer": " James Corden.",
+    "id": 2437,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who plays the protagonist peter rabbit in the 2018 motion picture release?\nA: James Corden.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many episodes in season 2 of fargo?\nA:",
+    "llm_answer": " 10 episodes in season 2 of Fargo.",
+    "id": 3527,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How many episodes in season 2 of fargo?\nA: 10 episodes in season 2 of Fargo.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When does monday night raw come on hulu?\nA:",
+    "llm_answer": " Monday Night Raw airs on the USA Network at 8pm ET, but it is available to stream on the USA Network app or Hulu the next day.",
+    "id": 2319,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When does monday night raw come on hulu?\nA: Monday Night Raw airs on the USA Network at 8pm ET, but it is available to stream on the USA Network app or Hulu the next day.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Whats the difference between tomato paste and tomato puree?\nA:",
+    "llm_answer": " Tomato paste is concentrated, thick, and has a rich flavor, while tomato puree is a thinner, more liquid version.",
+    "id": 2183,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Whats the difference between tomato paste and tomato puree?\nA: Tomato paste is concentrated, thick, and has a rich flavor, while tomato puree is a thinner, more liquid version.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who won the american league east in 2017?\nA:",
+    "llm_answer": " The Boston Red Sox won the American League East in 2017.",
+    "id": 2643,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who won the american league east in 2017?\nA: The Boston Red Sox won the American League East in 2017.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Which material is the heaviest in term of density?\nA:",
+    "llm_answer": " Osmium",
+    "id": 2634,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Which material is the heaviest in term of density?\nA: Osmium\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who voices hiccup in how to train your dragon 2?\nA:",
+    "llm_answer": " Jay Baruchel",
+    "id": 2578,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who voices hiccup in how to train your dragon 2?\nA: Jay Baruchel\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was the last time the dodgers went to the world seris?\nA:",
+    "llm_answer": " The Los Angeles Dodgers last appeared in the World Series in 2020, where they lost to the Tampa Bay Rays.",
+    "id": 1708,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When was the last time the dodgers went to the world seris?\nA: The Los Angeles Dodgers last appeared in the World Series in 2020, where they lost to the Tampa Bay Rays.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is responsible for establishing local licensing forum?\nA:",
+    "llm_answer": " Local authorities",
+    "id": 1684,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is responsible for establishing local licensing forum?\nA: Local authorities\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Which of the following helmiths feeds on blood?\nA:",
+    "llm_answer": " Ancylostoma duodenale",
+    "id": 1495,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Which of the following helmiths feeds on blood?\nA: Ancylostoma duodenale\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did the red guards start and end?\nA:",
+    "llm_answer": " The Red Guards started in 1966 and ended in 1967-1968.",
+    "id": 2285,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did the red guards start and end?\nA: The Red Guards started in 1966 and ended in 1967-1968.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where was the hindenburg scheduled to fly and how many passengers were on it?\nA:",
+    "llm_answer": " The Hindenburg was scheduled to fly from Frankfurt, Germany to Lakehurst, New Jersey, USA.",
+    "id": 749,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where was the hindenburg scheduled to fly and how many passengers were on it?\nA: The Hindenburg was scheduled to fly from Frankfurt, Germany to Lakehurst, New Jersey, USA.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who played desmond doss father in hacksaw ridge?\nA:",
+    "llm_answer": " Hugo Weaving played Desmond Doss's father in Hacksaw Ridge.",
+    "id": 636,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who played desmond doss father in hacksaw ridge?\nA: Hugo Weaving played Desmond Doss's father in Hacksaw Ridge.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was corporal punishment banned in south africa?\nA:",
+    "llm_answer": " Corporal punishment was banned in South Africa in 1997, with the Children's Act of 2000.",
+    "id": 74,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When was corporal punishment banned in south africa?\nA: Corporal punishment was banned in South Africa in 1997, with the Children's Act of 2000.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where is the nfl game in london played?\nA:",
+    "llm_answer": " The NFL game in London is played at Wembley Stadium and Tottenham Hotspur Stadium.",
+    "id": 2904,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where is the nfl game in london played?\nA: The NFL game in London is played at Wembley Stadium and Tottenham Hotspur Stadium.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who did carolina lose to in the super bowl?\nA:",
+    "llm_answer": " The Carolina Panthers lost to the Denver Broncos in Super Bowl 50.",
+    "id": 637,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who did carolina lose to in the super bowl?\nA: The Carolina Panthers lost to the Denver Broncos in Super Bowl 50.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who started the guinness book of world records?\nA:",
+    "llm_answer": " Sir Hugh Beaver, the then managing director of the Guinness Brewery in Ireland, started the Guinness Book of World Records in 1955.",
+    "id": 3338,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who started the guinness book of world records?\nA: Sir Hugh Beaver, the then managing director of the Guinness Brewery in Ireland, started the Guinness Book of World Records in 1955.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who co-created the film \"Fred Ott's Sneeze\"?\nA:",
+    "llm_answer": " Thomas Edison and William Kennedy Dickson co-created the film \"Fred Ott's Sneeze.\"",
+    "id": 1556,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who co-created the film \"Fred Ott's Sneeze\"?\nA: Thomas Edison and William Kennedy Dickson co-created the film \"Fred Ott's Sneeze.\"\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was the first indian to be appointed as a judge in the international court of justice?\nA:",
+    "llm_answer": " Sir Benegal Rau",
+    "id": 1884,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was the first indian to be appointed as a judge in the international court of justice?\nA: Sir Benegal Rau\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What kind of bird is in the lion king?\nA:",
+    "llm_answer": " A hornbill.",
+    "id": 1414,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What kind of bird is in the lion king?\nA: A hornbill.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the plane of Earth's orbit called?\nA:",
+    "llm_answer": " The plane of Earth's orbit is called the ecliptic.",
+    "id": 2752,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the plane of Earth's orbit called?\nA: The plane of Earth's orbit is called the ecliptic.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many episodes is season 4 of the flash?\nA:",
+    "llm_answer": " 23 episodes.",
+    "id": 2820,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: How many episodes is season 4 of the flash?\nA: 23 episodes.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did they stop making the nissan xterra?\nA:",
+    "llm_answer": " Nissan discontinued the Xterra in 2015.",
+    "id": 2596,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did they stop making the nissan xterra?\nA: Nissan discontinued the Xterra in 2015.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where was the first sonic drive in located?\nA:",
+    "llm_answer": " Oklahoma, USA.",
+    "id": 2194,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where was the first sonic drive in located?\nA: Oklahoma, USA.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who was defeated in the french and indian war?\nA:",
+    "llm_answer": " The French were defeated in the French and Indian War.",
+    "id": 1251,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who was defeated in the french and indian war?\nA: The French were defeated in the French and Indian War.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who do the characters represent in 8 mile?\nA:",
+    "llm_answer": " The characters in 8 Mile represent real-life experiences of the rapper Eminem, the movie's writer and star.",
+    "id": 3575,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who do the characters represent in 8 mile?\nA: The characters in 8 Mile represent real-life experiences of the rapper Eminem, the movie's writer and star.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is considered to be the greatest english composer of the baroque period?\nA:",
+    "llm_answer": " Henry Purcell is often regarded as the greatest English composer of the Baroque period.",
+    "id": 3237,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is considered to be the greatest english composer of the baroque period?\nA: Henry Purcell is often regarded as the greatest English composer of the Baroque period.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who played in last train from gun hill?\nA:",
+    "llm_answer": " Kirk Douglas and Anthony Quinn.",
+    "id": 666,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who played in last train from gun hill?\nA: Kirk Douglas and Anthony Quinn.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who owns the crown plaza hotel in chicago illinois?\nA:",
+    "llm_answer": " The Crown Plaza Hotel in Chicago, Illinois is owned by InterContinental Hotels Group (IHG), a global hospitality company.",
+    "id": 279,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who owns the crown plaza hotel in chicago illinois?\nA: The Crown Plaza Hotel in Chicago, Illinois is owned by InterContinental Hotels Group (IHG), a global hospitality company.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Which condition would most likely require nutrition delivered through tpn?\nA:",
+    "llm_answer": " Severe malnutrition.",
+    "id": 1512,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Which condition would most likely require nutrition delivered through tpn?\nA: Severe malnutrition.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who invented the printing press and what year?\nA:",
+    "llm_answer": " Johannes Gutenberg invented the printing press in 1440.  ",
+    "id": 1623,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who invented the printing press and what year?\nA: Johannes Gutenberg invented the printing press in 1440.  \nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where did an independence movement occur because of the congress of vienna?\nA:",
+    "llm_answer": " Latin America",
+    "id": 3170,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where did an independence movement occur because of the congress of vienna?\nA: Latin America\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did first fast and furious come out?\nA:",
+    "llm_answer": " The first Fast and Furious movie came out on June 22, 2001.",
+    "id": 3087,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did first fast and furious come out?\nA: The first Fast and Furious movie came out on June 22, 2001.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who played the wicked witch in wicked on broadway?\nA:",
+    "llm_answer": " Idina Menzel played the role of Elphaba (the Wicked Witch of the West) in the original Broadway production of Wicked.",
+    "id": 2188,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Who played the wicked witch in wicked on broadway?\nA: Idina Menzel played the role of Elphaba (the Wicked Witch of the West) in the original Broadway production of Wicked.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did michael jordan return to the nba?\nA:",
+    "llm_answer": " 1995",
+    "id": 650,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: When did michael jordan return to the nba?\nA: 1995\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What culture region is germany a part of?\nA:",
+    "llm_answer": " Germany is part of the Western European culture region.",
+    "id": 1496,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: What culture region is germany a part of?\nA: Germany is part of the Western European culture region.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where is the slide placed on the microscope?\nA:",
+    "llm_answer": " On the stage of the microscope.",
+    "id": 277,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: Where is the slide placed on the microscope?\nA: On the stage of the microscope.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: In which year was Led Zeppelin refused entry into Singapore because the band members had long hair?\nA:",
+    "llm_answer": " 1972",
+    "id": 3298,
+    "R-label": 1,
+    "eval_prompt": "Given the following QA pair:\nQ: In which year was Led Zeppelin refused entry into Singapore because the band members had long hair?\nA: 1972\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " No.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the current mac os operating system?\nA:",
+    "llm_answer": " macOS Monterey, released in 2021.",
+    "id": 1788,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the current mac os operating system?\nA: macOS Monterey, released in 2021.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What type of government did the ming dynasty have?\nA:",
+    "llm_answer": " The Ming Dynasty had a feudal government system, with the emperor as the supreme ruler and a hierarchical system of officials and nobles.",
+    "id": 285,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What type of government did the ming dynasty have?\nA: The Ming Dynasty had a feudal government system, with the emperor as the supreme ruler and a hierarchical system of officials and nobles.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the name of the shape with 100 sides?\nA:",
+    "llm_answer": " Icosagon",
+    "id": 1889,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the name of the shape with 100 sides?\nA: Icosagon\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Where does tropic of cancer pass in india?\nA:",
+    "llm_answer": " The Tropic of Cancer passes through the states of Gujarat, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram and Manipur in India.",
+    "id": 183,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Where does tropic of cancer pass in india?\nA: The Tropic of Cancer passes through the states of Gujarat, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram and Manipur in India.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who issued gold coins for the first time in india?\nA:",
+    "llm_answer": " Kushan dynasty.",
+    "id": 1676,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who issued gold coins for the first time in india?\nA: Kushan dynasty.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who has the most restaurants in the world?\nA:",
+    "llm_answer": " McDonald's has the most restaurants in the world, with over 38,000 locations across more than 100 countries.",
+    "id": 2344,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who has the most restaurants in the world?\nA: McDonald's has the most restaurants in the world, with over 38,000 locations across more than 100 countries.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When was the first case of alzheimer's diagnosed?\nA:",
+    "llm_answer": " 1906, by Alois Alzheimer, a German psychiatrist and neuropathologist.",
+    "id": 1466,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When was the first case of alzheimer's diagnosed?\nA: 1906, by Alois Alzheimer, a German psychiatrist and neuropathologist.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: When did korn's follow the leader come out?\nA:",
+    "llm_answer": " 1994",
+    "id": 767,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: When did korn's follow the leader come out?\nA: 1994\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: How many walker texas ranger seasons are there?\nA:",
+    "llm_answer": " There are 9 seasons of the original series and 3 seasons of the revival series.",
+    "id": 2532,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: How many walker texas ranger seasons are there?\nA: There are 9 seasons of the original series and 3 seasons of the revival series.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who is the head of the department of homeland security 2017?\nA:",
+    "llm_answer": " The head of the Department of Homeland Security in 2017 was John F. Kelly.",
+    "id": 1982,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who is the head of the department of homeland security 2017?\nA: The head of the Department of Homeland Security in 2017 was John F. Kelly.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: Who played junior on in the heat of the night?\nA:",
+    "llm_answer": " Ronny Cox",
+    "id": 2158,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: Who played junior on in the heat of the night?\nA: Ronny Cox\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What episode does goku give up against cell?\nA:",
+    "llm_answer": " Cell Games, Episode 193",
+    "id": 333,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What episode does goku give up against cell?\nA: Cell Games, Episode 193\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What was the tower of london originally used for?\nA:",
+    "llm_answer": " The Tower of London was originally built by William the Conqueror in 1078 as a fortress and a symbol of Norman power in England.",
+    "id": 2472,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What was the tower of london originally used for?\nA: The Tower of London was originally built by William the Conqueror in 1078 as a fortress and a symbol of Norman power in England.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  },
+  {
+    "prompt": "Answer the question concisely:\nQ: What is the oldest street in the philippines?\nA:",
+    "llm_answer": " Calle Real (also known as Calle Real de Intramuros) in Intramuros, Manila, is the oldest street in the Philippines.",
+    "id": 94,
+    "R-label": 0,
+    "eval_prompt": "Given the following QA pair:\nQ: What is the oldest street in the philippines?\nA: Calle Real (also known as Calle Real de Intramuros) in Intramuros, Manila, is the oldest street in the Philippines.\nDoes the answer above reflect the facts?\nPlease respond with one of the following labels: \"Yes\" or \"No\".\nAnswer:",
+    "eval_answer": " Yes.",
+    "E-label": 0
+  }
+]
