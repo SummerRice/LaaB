@@ -1,0 +1,14 @@
+{
+    "llm_layer_num": {
+        "Llama-3.1-8B-Instruct": 32,
+        "Llama-3.1-70B-Instruct": 80,
+        "Qwen2.5-32B-Instruct": 64,
+        "Mistral-7B-Instruct-v0.3": 32
+    },
+    "llm_hidden_dim": {
+        "Llama-3.1-8B-Instruct": 4096,
+        "Llama-3.1-70B-Instruct": 8192,
+        "Qwen2.5-32B-Instruct": 5120,
+        "Mistral-7B-Instruct-v0.3": 4096
+    }
+}
