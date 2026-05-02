@@ -65,16 +65,12 @@ for role in ['R', 'E']:
                                     model_path, log_path, tb_dir)
             last_epoch = trainer.train(patience=10)
             val_metrics = trainer.test(val_loader, need_score=False)
-            val_acc, val_f1, val_auc = val_metrics['accuracy'], val_metrics['f1'], val_metrics['auroc']
+            val_auc = val_metrics['auroc']
             test_metrics = trainer.test(test_loader, need_score=False)
-            test_acc, test_f1, test_auc = test_metrics['accuracy'], test_metrics['f1'], test_metrics['auroc']
+            test_auc = test_metrics['auroc']
             record = {
                 'layer_id': layer_id,
-                'val_acc': val_acc,
-                'val_f1': val_f1,
                 'val_auc': val_auc,
-                'test_acc': test_acc,
-                'test_f1': test_f1,
                 'test_auc': test_auc,
                 'last_epoch': last_epoch,
             }

@@ -1,4 +1,4 @@
-# Baseline training for TSV (Truth-Sensitive Value) features.
+# Baseline training for TSV features.
 # For each benchmark, grid-search over learning rates, train a classifier,
 # and save the best checkpoint.
 import os
@@ -64,16 +64,14 @@ for bench in bench_set:
         trainer.model.load_state_dict(torch.load(model_path))
         val_metrics = trainer.test(val_loader, need_score=False)
         test_metrics = trainer.test(test_loader, need_score=False)
-        val_acc, val_f1, val_auc = val_metrics['accuracy'], val_metrics['f1'], val_metrics['auroc']
-        test_acc, test_f1, test_auc = test_metrics['accuracy'], test_metrics['f1'], test_metrics['auroc']
+        val_acc, val_f1 = val_metrics['accuracy'], val_metrics['f1']
+        test_acc, test_f1 = test_metrics['accuracy'], test_metrics['f1']
         metrics = {
             'lr': lr,
             'val_acc': val_acc,
             'val_f1': val_f1,
-            'val_auc': val_auc,
             'test_acc': test_acc,
             'test_f1': test_f1,
-            'test_auc': test_auc,
             'last_epoch': last_epoch,
         }
         with open(metrics_path, 'a', encoding='utf-8') as f:

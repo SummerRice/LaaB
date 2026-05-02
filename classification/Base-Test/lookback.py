@@ -62,19 +62,9 @@ for bench in bench_set:
 
     test_metrics = trainer.test(test_loader, need_score=False)
     test_acc, test_f1 = test_metrics['accuracy'], test_metrics['f1']
-    test_auc = test_metrics['auroc']
-    detail_f1 = test_metrics['detail_f1']
-    prec, recall = test_metrics['precision'], test_metrics['recall']
     metrics_set[bench] = {
         'mac-f1': test_f1,
         'acc': test_acc,
-        'f1_0': detail_f1[0],
-        'f1_1': detail_f1[1],
-        'prec_0': prec[0],
-        'prec_1': prec[1],
-        'recall_0': recall[0],
-        'recall_1': recall[1],
-        'auroc': test_auc
     }
 
 # Export metrics as a percentage table to Excel
