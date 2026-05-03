@@ -1,4 +1,4 @@
-# LaaB: Logical Consistency as a Bridge
+# LaaB
 
 Official repository for **"Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments"**, *ACL 2026 Main Conference*.
 
