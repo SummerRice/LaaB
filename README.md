@@ -1,6 +1,6 @@
 # LaaB
 
-Official repository for **"Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments"**, *ACL 2026 Main Conference*.
+Official repository for **"Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments"**, *ACL 2026 Main Conference*. [[ArXiv](https://arxiv.org/abs/2605.03971)]
 
 ---
 
@@ -204,3 +204,19 @@ SEED=43                         # Random seed
 Test results are exported as Excel files to `results/`:
 - **Baseline:** `results/Base/{method}/test/{llm}/metrics-R.xlsx`
 - **LaaB:** `results/LaaB_S2/{method}/test/{llm}/metrics-R.xlsx`
+
+---
+
+## Citation
+
+```bibtex
+@misc{mi2026logicalconsistencybridgeimproving,
+      title={Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments}, 
+      author={Hao Mi and Qiang Sheng and Shaofei Wang and Beizhe Hu and Yifan Sun and Zhengjia Wang and Hengqi Zeng and Yang Li and Danding Wang and Juan Cao},
+      year={2026},
+      eprint={2605.03971},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2605.03971}, 
+}
+```
