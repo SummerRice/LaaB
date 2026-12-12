@@ -210,13 +210,24 @@ Test results are exported as Excel files to `results/`:
 ## Citation
 
 ```bibtex
-@misc{mi2026logicalconsistencybridgeimproving,
-      title={Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments}, 
-      author={Hao Mi and Qiang Sheng and Shaofei Wang and Beizhe Hu and Yifan Sun and Zhengjia Wang and Hengqi Zeng and Yang Li and Danding Wang and Juan Cao},
-      year={2026},
-      eprint={2605.03971},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2605.03971}, 
+@inproceedings{mi-etal-2026-logical,
+    title = "Logical Consistency as a Bridge: Improving {LLM} Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments",
+    author = "Mi, Hao  and
+      Sheng, Qiang  and
+      Wang, Shaofei  and
+      Hu, Beizhe  and
+      Sun, Yifan  and
+      Wang, Zhengjia  and
+      Zeng, Hengqi  and
+      Li, Yang  and
+      Wang, Danding  and
+      Cao, Juan",
+    booktitle = "Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    year = "2026",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.acl-long.286/",
+    doi = "10.18653/v1/2026.acl-long.286",
+    pages = "6311--6330",
+    ISBN = "979-8-89176-390-6",
 }
 ```
